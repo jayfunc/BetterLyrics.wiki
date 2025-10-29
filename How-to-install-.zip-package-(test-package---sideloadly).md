@@ -14,25 +14,25 @@ Now you are good to go.
 
 ## Steps
 
-## Step 1
+### Step 1
 
 Unzip the downloaded .zip file, right-click on "install.ps1", select "Run using PowerShell".
 
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/Sideloadly/image-2.png)
 
-## Step 2
+### Step 2
 
 Press "Enter" to continue and agree to the pop-up window.
 
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/Sideloadly/image-3.png)
 
-## Step 3
+### Step 3
 
 Enter "Y" to install the cert.
 
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/Sideloadly/image-5.png)
 
-## Step 4
+### Step 4
 
 You are good to go now.
 
