@@ -1,18 +1,18 @@
-### 🤔 Where can I find the logs?
+## 🤔 Where can I find the logs?
 `%LocalAppData%\Packages\37412.BetterLyrics_rd1g0rsrrtxw8\LocalCache\logs`
 
-### 🤔 Where can I find the lyrics cache?
+## 🤔 Where can I find the lyrics cache?
 `%LocalAppData%\Packages\37412.BetterLyrics_rd1g0rsrrtxw8\LocalCache\lyrics`
 
-### 🤔 I cannot see any buttons.
+## 🤔 I cannot see any buttons.
 
 By default, the top command bar and the bottom command bar (playback control panel) are automatically hidden when your mouse is out of those areas. Just hover your mouse back to those areas to show them again.
 
-### 🤔 No music is playing now. What should I do?
+## 🤔 No music is playing now. What should I do?
 
-Some of the players need additional config, check out **Multiple Music Players Supported** under [this](https://github.com/jayfunc/BetterLyrics/blob/dev/README.md#-highlighted-features) section.
+Some of the players need additional config, check out **Multiple Music Players Supported** under [this](https://github.com/jayfunc/BetterLyrics/blob/dev/README.md##-highlighted-features) section.
 
-### 🤔 How to add more modes?
+## 🤔 How to add more modes?
 
 If this is the first time that you use this app, only the standard mode was initially added for you. To add more modes, follow the steps below:
 
@@ -20,13 +20,13 @@ Settings -> Lyrics window manager -> Create from templates -> Fullscreen mode
 
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/PixPin_2025-10-24_18-06-32.gif)
 
-### 🤔 How to switch modes?
+## 🤔 How to switch modes?
 
 You can switch modes by pressing the default shortcuts `Ctrl + Alt + S` and then choosing one of the modes displayed on your screen. (Press `Escape` to close the choosing window)
 
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/PixPin_2025-10-24_18-07-45.gif)
 
-### 🤔 How to move and resize the window? I cannot touch the window.
+## 🤔 How to move and resize the window? I cannot touch the window.
 
 If you are not able to select and move the window, make sure that you have both:
 
@@ -39,20 +39,20 @@ Alternatively, you can skip the steps above and directly adjust window position 
 
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/PixPin_2025-10-25_09-08-47.gif)
 
-### 🤔 How to install ".msixbundle" package? (for test package only)
+## 🤔 How to install ".msixbundle" package? (for test package only)
 [See this doc](https://github.com/jayfunc/BetterLyrics/blob/dev/Sideloadly/index.md)
 
-### 🤔 Lyrics are moving back and forth constantly.
+## 🤔 Lyrics are moving back and forth constantly.
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-08-22_14-59-53.png)
 
 Go to Settings > Playback sources > Disable "Lyrics timeline sync" or increase "Lyrics timeline sync threshold"
 
-### 🤔 Wrong lyrics are shown.
+## 🤔 Wrong lyrics are shown.
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/image.png)
 
 Open the search panel to manually search for the correct lyrics.
 
-### 🤔 Bottom command bar (playback control panel) is hidden?
+## 🤔 Bottom command bar (playback control panel) is hidden?
 
 By default, the playback control panel at the bottom is hidden automatically when your mouse is out of that area. 
 
