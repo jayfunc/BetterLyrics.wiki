@@ -10,7 +10,7 @@ By default, the top command bar and the bottom command bar (playback control pan
 
 ## 🤔 No music is playing now. What should I do?
 
-Some of the players need additional config, check out **Multiple Music Players Supported** under [this](https://github.com/jayfunc/BetterLyrics/blob/dev/README.md##-highlighted-features) section.
+Some of the players need additional config, check it out [here](https://github.com/jayfunc/BetterLyrics/wiki/Known-supported-music-players-(configuration-guidance)).
 
 ## 🤔 How to add more modes?
 
@@ -35,7 +35,7 @@ If you are not able to select and move the window, make sure that you have both:
 
 > Click-through ensure that all mouse activity will go through a pinned widget and straight to the underlying game or application - [Microsoft Learn](https://learn.microsoft.com/en-us/gaming/game-bar/guide/click-through)
 
-Alternatively, you can skip the steps above and directly adjust window position and size in `General` in  `Lyrics window manager`. See the clip below.
+Alternatively, you can skip the steps above and directly adjust the window position and size in `General` in  `Lyrics window manager`. See the clip below.
 
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/PixPin_2025-10-25_09-08-47.gif)
 
