@@ -21,9 +21,14 @@
 - Install the [BetterNCM plugin](https://microblock.cc/betterncm) first
 - After that, install the [InfLink-rs](https://github.com/apoint123/inflink-rs) plugin in PluginMarket. After the installation is complete, please restart 网易云音乐. At this point, all preparatory operations have been completed. Enjoy it!
 
+<img src="https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-11-01_19-25-56.png" width="600">
+
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/KugouMusic.png" width="24"> 酷狗音乐
 
 - Please make sure that the 酷狗音乐 setting "Support system playback controls, such as lock screen interface" is turned on
+
+<img src="https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-11-01_12-51-44.png" width="600">
+
 - No timeline information broadcast, which means when you change the timeline position in Kugou Music, BetterLyrics has no way to detect this change
 - ⚠️ Please note that there are issues with the timeline due to Kugou itself
 
