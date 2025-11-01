@@ -1,3 +1,7 @@
+## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/Logo.png" width="24"> BetterLyrics
+
+- Yes! This app also serves as a music player.
+
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/AppleMusic.png" width="24"> Apple Music
 
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/Spotify.png" width="24"> Spotify
@@ -15,6 +19,8 @@
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/Listen1.png" width="24"> Listen 1
 
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/SaltPlayerForWindows.png" width="24"> Salt Player for Windows
+
+## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/AMLLPlayer.png" width="24"> AMLL Player
 
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/NetEaseCloudMusic.png" width="24"> 网易云音乐
 
