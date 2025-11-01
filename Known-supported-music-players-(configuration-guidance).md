@@ -1,4 +1,17 @@
-[BetterLyrics](https://github.com/jayfunc/BetterLyrics) | [Apple Music](https://music.apple.com) | [Spotify](https://open.spotify.com) | [PotPlayer](https://potplayer.daum.net) | [Window Media Player)](https://apps.microsoft.com/detail/9wzdncrfj3pt) | [Google Chrome](https://www.google.com/chrome) | [Microsoft Edge](https://www.microsoft.com/edge) | [MoeKoe Music](https://github.com/MoeKoeMusic/MoeKoeMusic) | [Listen 1](https://listen1.github.io/listen1) | [Salt Player for Windows](https://moriafly.com/program/spw.html) | [AMLL Player](https://github.com/Steve-xmh/applemusic-like-lyrics/blob/full-refractor/packages/player/README.md) | [HyPlayer](https://github.com/HyPlayer/HyPlayer)
+| Music Player | Description | Plugin |
+| ----------- | ------------- | ------------- |
+| [BetterLyrics](https://github.com/jayfunc/BetterLyrics) | - | - |
+| [Apple Music](https://music.apple.com) | - | - |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+
+[Spotify](https://open.spotify.com) | [PotPlayer](https://potplayer.daum.net) | [Window Media Player)](https://apps.microsoft.com/detail/9wzdncrfj3pt) | [Google Chrome](https://www.google.com/chrome) | [Microsoft Edge](https://www.microsoft.com/edge) | [MoeKoe Music](https://github.com/MoeKoeMusic/MoeKoeMusic) | [Listen 1](https://listen1.github.io/listen1) | [Salt Player for Windows](https://moriafly.com/program/spw.html) | [AMLL Player](https://github.com/Steve-xmh/applemusic-like-lyrics/blob/full-refractor/packages/player/README.md) | [HyPlayer](https://github.com/HyPlayer/HyPlayer)
 
 ## [网易云音乐](https://music.163.com)
 
