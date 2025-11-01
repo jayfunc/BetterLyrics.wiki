@@ -1,20 +1,21 @@
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/AppleMusic.png" width="24"> Apple Music
 
-- No additional configuration needed
-
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/Spotify.png" width="24"> Spotify
-
-- No additional configuration needed
 
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/PotPlayer.png" width="24"> PotPlayer
 
-- No additional configuration needed
-
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/MediaPlayerWindows11.png" width="24"> Media Player (System)
 
-- No additional configuration needed
+## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/Chrome.png" width="24"> Google Chrome
 
- 
+## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/Edge.png" width="24"> Microsoft Edge
+
+## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/MoeKoeMusic.png" width="24"> MoeKoe Music
+
+## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/Listen1.png" width="24"> Listen 1
+
+## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/SaltPlayerForWindows.png" width="24"> Salt Player for Windows
+
 ## <img src="https://github.com/jayfunc/BetterLyrics/blob/dev/BetterLyrics.WinUI3/BetterLyrics.WinUI3/Assets/NetEaseCloudMusic.png" width="24"> 网易云音乐
 
 - Please make sure that you have the latest version (3.1.20+) of 网易云音乐 installed on your PC.
