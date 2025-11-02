@@ -14,6 +14,7 @@
 | [Microsoft Edge](https://www.microsoft.com/edge) | - | - |
 | [MoeKoe Music](https://github.com/MoeKoeMusic/MoeKoeMusic) | - | - |
 | [MusicBee](https://getmusicbee.com) | https://github.com/HenryPDT/mb_MediaControl | - |
+| [PlanetMusic](https://apps.microsoft.com/detail/9nt5122pwqb8) | - | - |
 | [PotPlayer](https://potplayer.daum.net) | - | - |
 | [QQ 音乐](https://y.qq.com) | - | Keep it at the latest version and enable "Show System Media Transport Controls (SMTC)" in QQ 音乐 settings |
 | [Salt Player for Windows](https://moriafly.com/program/spw.html) | - | - |
