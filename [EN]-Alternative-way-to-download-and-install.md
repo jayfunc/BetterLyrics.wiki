@@ -8,4 +8,4 @@
 
 ## Sideloadly install
 
-Download from Google Drive (see [release](https://github.com/jayfunc/BetterLyrics/releases/latest) for the download link) and follow the instructions [here](https://github.com/jayfunc/BetterLyrics/wiki/How-to-install-.zip-package-(test-package---sideloadly)).
+Download from Google Drive (see [release](https://github.com/jayfunc/BetterLyrics/releases/latest) for the download link) and follow the instructions [here](https://github.com/jayfunc/BetterLyrics/wiki/%5BEN%5D-How-to-install-.zip-package-(sideloadly)).
