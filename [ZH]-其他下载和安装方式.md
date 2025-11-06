@@ -12,4 +12,4 @@
 
 ## 侧载安装
 
-从 Google 云端硬盘下载（下载链接请参见[发布](https://github.com/jayfunc/BetterLyrics/releases/latest)），并按照[此处](https://github.com/jayfunc/BetterLyrics/wiki/How-to-install-.zip-package-(test-package---sideloadly))中的说明进行操作。
+从 Google 云端硬盘下载（下载链接请参见[发布](https://github.com/jayfunc/BetterLyrics/releases/latest)），并按照[此处](https://github.com/jayfunc/BetterLyrics/wiki/%5BZH%5D-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85-.zip-%E8%BD%AF%E4%BB%B6%E5%8C%85%EF%BC%88%E4%BE%A7%E8%BD%BD%EF%BC%89)中的说明进行操作。
