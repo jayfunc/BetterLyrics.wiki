@@ -40,7 +40,7 @@ Alternatively, you can skip the steps above and directly adjust the window posit
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/PixPin_2025-10-25_09-08-47.gif)
 
 ## 🤔 How to install ".msixbundle" package? (for test package only)
-[See this doc](https://github.com/jayfunc/BetterLyrics/blob/dev/Sideloadly/index.md)
+[See this doc](https://github.com/jayfunc/BetterLyrics/wiki/%5BEN%5D-How-to-install-.zip-package-(sideloadly))
 
 ## 🤔 Lyrics are moving back and forth constantly.
 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-08-22_14-59-53.png)
