@@ -10,7 +10,7 @@ By default, the top command bar and the bottom command bar (playback control pan
 
 ## 🤔 No music is playing now. What should I do?
 
-Some of the players need additional config, check it out [here](https://github.com/jayfunc/BetterLyrics/wiki/Known-supported-music-players-(configuration-guidance)).
+Some of the players need additional config, check it out [here](https://github.com/jayfunc/BetterLyrics/wiki/%5BEN%5D-Known-supported-music-players-(configuration-guidance)).
 
 ## 🤔 How to add more modes?
 
