@@ -44,7 +44,7 @@
 
 ## 🤔 如何安装“.msixbundle”包？（仅用于测试包）
 
-[请参阅此文档](https://github.com/jayfunc/BetterLyrics/blob/dev/Sideloadly/index.md)
+[请参阅此文档](https://github.com/jayfunc/BetterLyrics/wiki/%5BZH%5D-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85-.zip-%E8%BD%AF%E4%BB%B6%E5%8C%85%EF%BC%88%E4%BE%A7%E8%BD%BD%EF%BC%89)
 
 ## 🤔 歌词一直在来回移动。 ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-08-22_14-59-53.png)
 
