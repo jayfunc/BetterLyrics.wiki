@@ -12,7 +12,7 @@
 
 ## 🤔 现在没有音乐播放。我该怎么办？
 
-部分播放器需要额外配置，请查看[此处](https://github.com/jayfunc/BetterLyrics/wiki/Known-supported-music-players-(configuration-guidance))。
+部分播放器需要额外配置，请查看[此处](https://github.com/jayfunc/BetterLyrics/wiki/%5BZH%5D-%E5%B7%B2%E7%9F%A5%E6%94%AF%E6%8C%81%E7%9A%84%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8%EF%BC%88%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97%EF%BC%89)。
 
 ## 🤔 如何添加更多模式？
 
