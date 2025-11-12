@@ -1,5 +1,5 @@
 Welcome to the BetterLyrics wiki!
 
-English version: https://jayfunc.blog/work/betterlyrics
+https://jayfunc.vercel.app/work/betterlyrics
 
-Chinese version（简体中文）: https://jayfunc.blog/work/betterlyrics-cn
+中国大陆加速访问（简体中文）：https://jayfunc.blog/work/betterlyrics-cn
