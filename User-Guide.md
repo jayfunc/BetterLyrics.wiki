@@ -2,48 +2,78 @@
 
 ## 🎵 Playback & Connection
 
-### 🤔 Shows no music is playing
+### 🤔 I use Netease Cloud Music as my music player
 
-Some players require additional configuration. Please check [here](#supported-music-players-configuration-guide).
+It is strongly recommended to first browse the configuration guide [here](#known-supported-music-players-configuration-guide).
+
+### 🤔 Shows "No music playing"
+
+Some players require extra configuration. Please check [here](#known-supported-music-players-configuration-guide).
+
+### 🤔 How to play local songs via this software?
+
+1. Ensure the local songs folder has been added to the software (Refer to Step 1 in [How to set up local lyrics sources?](#how-to-set-up-local-lyrics-sources)).
+2. Open `Music Library`.
+    - Can be opened via the book button in the top-left area of the lyrics window.
+    - Or by right-clicking the software icon in the system tray and selecting "Open Music Library".
 
 ## 🪟 Window & Interaction
 
-### 🤔 How do I move and resize the window?
+### 🤔 How to move and resize the window?
 
-If you cannot select or move the window, please ensure you have completed the following two actions:
-- Disable `Click-through` in the `Advanced Settings` of `Lyrics Window Management`.
-- Set the `Draggable Area` option to anything **_other than_** `None` in the `General` settings of `Lyrics Window Management`.
+If you cannot select or move the window, please ensure you have completed the following two operations:
+- Disable `Click-through` in `Advanced Settings` under `Lyrics Window Management`.
+- Set the `Draggable Area` option to anything **_other than_** `None` in the `General` settings under `Lyrics Window Management`.
 
-> Click-through ensures all mouse activity passes through the fixed window widgets, jumping directly to the underlying game or application - [Microsoft Learn](https://learn.microsoft.com/en-us/gaming/game-bar/guide/click-through)
+> Click-through ensures all mouse activity passes through the fixed widget, going directly to the underlying game or application - [Microsoft Learn](https://learn.microsoft.com/en-us/gaming/game-bar/guide/click-through)
 
-Alternatively, skip the above steps and adjust the window position and size directly by going to `Settings` -> `Lyrics Window Management` -> `General` -> `Window Bounds`.
+Alternatively, skip the steps above and go directly to `Settings` -> `Lyrics Window Management` -> `General` -> `Window Borders` to adjust the window position and size.
 
-### 🤔 I can't see any buttons / Is the bottom command bar hidden?
+### 🤔 I can't see any buttons / The bottom command bar is hidden
 
-**Top and Bottom Command Bars:**
-By default, the top and bottom command bars (playback control panel) automatically hide when the mouse moves out of their areas. Simply hover over these areas to show them again.
+**Top & Bottom Command Bars:**
+By default, when the mouse moves out of the top command bar and bottom command bar (playback control panel) areas, they automatically hide. Simply hover your mouse over these areas to show them again.
 
-**Cannot summon the bottom panel:**
-When the window is too small to display the panel, you can only show the playback control panel by hovering over the bottom of the lyrics window and clicking the white line, or by right-clicking inside the window directly.
+**Cannot summon bottom panel:**
+When the window is too small to display the panel, you can only show the playback control panel by hovering over the bottom of the lyrics window and clicking the white line, or by directly right-clicking inside the window.
+
+### 🤔 How to go full screen?
+
+In this software, full screen is treated as a separate status mode. Please refer to [How to switch modes?](#-how-to-switch-modes)
+
+### 🤔 What are the default shortcuts?
+
+- `Ctrl + Alt + H`: Show/Hide lyrics window
+- `Ctrl + Alt + B`: Show/Hide lyrics window border
+- `Ctrl + Alt + C`: Enable/Disable lyrics window mouse click-through ([What is click-through?](https://learn.microsoft.com/en-us/gaming/game-bar/guide/click-through))
+- `Ctrl + Alt + S`: Switch lyrics window status (mode)
+- `Ctrl + Alt + P`: Play/Pause current track
+- `Ctrl + Alt + Right`: Next track
+- `Ctrl + Alt + Left`: Previous track
+
+> You can go to `Settings` -> `App Appearance & Behavior` to change the above shortcuts.
 
 ## 📃 Lyrics Display
 
-### 🤔 Incorrect lyrics are displayed (Match error)
+### 🤔 Incorrect lyrics displayed (Mismatch)
 
-Open the lyrics search window to manually search for the correct lyrics.
+- Please go to `Settings` -> `Playback Sources` -> `Lyrics Search Strategy` and select `Best Match`.
+> Note: For each song, the first time using Best Match will take about 10 seconds. Please be patient.
 
-The lyrics search window can be opened in one of the following ways:
-- Move the mouse to the bottom area of the window until the bottom control bar appears, then click the magnifying glass icon (🔍) on the bottom right to open the lyrics search window.
-- Right-click the software icon in the system tray and select "Open Lyrics Window".
+- Or open the lyrics search window to manually search for the correct lyrics.
 
-### 🤔 The lyrics keep moving back and forth (Timeline jumping)
+> The lyrics search window can be opened in one of the following ways:
+> - Move the mouse to the lower area of the window until the bottom control bar appears, then click the magnifying glass icon (🔍) on the bottom right to open the search window.
+> - Right-click the software icon in the system tray and select "Open Lyrics Window".
 
-Go to `Settings` > `Playback Source` > Disable `Lyrics Timeline Sync` or increase the `Lyrics Timeline Sync Threshold`.
+### 🤔 Lyrics keep moving back and forth (Timeline jumping)
 
-### 🤔 How do I setup local lyrics source?
+Go to `Settings` > `Playback Sources` > Disable `Lyrics Timeline Sync` or increase the `Lyrics Timeline Sync Threshold`.
+
+### 🤔 How to set up local lyrics sources?
 
 **Step 1: Add Folder**
-Go to `Settings` -> `Media Library`, click the `Add` button, add the folder where you store your lyrics (or music files with embedded lyrics), and ensure the switch on the right is **"On"**.
+Go to `Settings` -> `Media Library`, click the `Add` button, add the folder where you store lyrics (or music files containing embedded lyrics), and ensure the switch on the right is set to **"On"**.
 
 **Step 2: Prepare Files**
 The software supports two methods:
@@ -51,34 +81,39 @@ The software supports two methods:
 1.  **External Lyrics Files (.lrc/.eslrc/.ttml)**
     When comparing, the software **does not distinguish word order** and **automatically ignores punctuation**.
     * **Recommended Naming:** `Artist - Title.lrc`
-    * **Also Supported:** `Title Artist.lrc`
-    * **Also Supported:** `Title (Live) - Artist.lrc`
-    * *Example: When playing "Love Story" by Taylor Swift, the file name `love_story_taylor_swift.lrc` can also be accurately identified.*
+    * **Also Supports:** `Title Artist.lrc`
+    * **Also Supports:** `Title (Live) - Artist.lrc`
+    * *Example: When playing Taylor Swift's "Love Story", the filename `love_story_taylor_swift.lrc` can also be accurately identified.*
 
 2.  **Embedded Lyrics**
-    If your local music files (.mp3/.flac, etc.) already have lyrics written in their tags, the software will automatically read them.
+    If lyrics are already written into the tags of your local music files (.mp3/.flac, etc.), the software will also automatically read them.
 
-> Recommended ways to check music file tag information:
-> - [Music Tag](https://www.cnblogs.com/vinlxc/p/11347744.html): Browse local song meta information
-> - If **Step 1: Add Folder** is completed, you can go to the `Music Library` in BetterLyrics, click the three dots icon (···) on the right side of the music item to show the parsed meta information (which may differ from the actual information).
+> We recommend the following ways to check music file tag information:
+> - [Music Tag](https://www.cnblogs.com/vinlxc/p/11347744.html): Browse local song metadata.
+> - If **Step 1: Add Folder** is completed, go to the BetterLyrics `Music Library` and click the three dots icon (···) on the right of a music entry to show parsed metadata (may differ from actual info).
 
-> To ensure successful matching for **Embedded Lyrics**, the following tools are recommended:
-> - [Music Tag](https://www.cnblogs.com/vinlxc/p/11347744.html): Batch write **all meta information** into local music file tags
-> - [LDDC](https://github.com/chenmozhijin/LDDC): Batch write **verbatim lyrics** into local music file tags
+> To ensure smooth matching for the **Embedded Lyrics** method, the following tools are recommended:
+> - [Music Tag](https://www.cnblogs.com/vinlxc/p/11347744.html): Batch write **all metadata** into local music file tags.
+> - [LDDC](https://github.com/chenmozhijin/LDDC): Batch write **verbatim lyrics** into local music file tags.
 
-## 🎨 Mode & Appearance
+### 🤔 Partial garbled text in lyrics
 
-### 🤔 How do I add more modes?
+This is usually a default font setting issue. Go to `Settings` -> `Lyrics Window Management` -> `Lyrics Style` -> `Lyrics Font` -> Type `Arial` to get the most stable display effect.
+
+## 🎨 Modes & Appearance
+
+### 🤔 How to add more modes?
 
 The software has initially added all preset modes for you.
 
-You can import window state files shared by others: Go to `Settings` -> `Lyrics Window Management` -> Import (Down arrow icon) -> Select the file to import (`.json` format).
+You can import window status files shared by others: Go to `Settings` -> `Lyrics Window Management` -> Import (Down Arrow Icon) -> Select the file to import (`.json` format).
 
-> To export the window state, right-click on the window state and select `Export`.
+> To export window status, right-click the window status and select `Export`.
 
-### 🤔 How do I switch modes?
+### 🤔 How to switch modes?
 
-You can switch modes by pressing the default shortcut `Ctrl + Alt + S` and selecting a mode displayed on the screen. (Press `Esc` to close the selection window)
+- Press the default shortcut `Ctrl + Alt + S`, then select the mode displayed on the screen to switch. (Press `Esc` to close the selection window).
+- Find the double-headed arrow icon in the top-left area of the lyrics window and click it to summon the lyrics window switcher.
 
 ## 📂 Data & Feedback
 
@@ -86,14 +121,14 @@ You can switch modes by pressing the default shortcut `Ctrl + Alt + S` and selec
 
 `%LocalAppData%\Packages\37412.BetterLyrics_rd1g0rsrrtxw8\LocalCache\lyrics`
 
-### 🤔 How do I report an issue? (Log location)
+### 🤔 How to report issues? (Log location)
 
-Please include software logs when reporting issues. The log location is as follows:
+Please attach software logs when reporting issues. The log location is as follows:
 `%LocalAppData%\Packages\37412.BetterLyrics_rd1g0rsrrtxw8\LocalCache\logs`
 
-# Supported Music Players (Configuration Guide)
+# Known Supported Music Players (Configuration Guide)
 
-Usage: Find your music player and install the `plugin` listed in the table.
+Usage: Find your music player and install the `Plugin` listed in the table.
 
 | Music Player | Plugin | Notes |
 | :--- | :--- | :--- |
@@ -107,13 +142,13 @@ Usage: Find your music player and install the `plugin` listed in the table.
 | [iTunes](https://apps.microsoft.com/detail/9pb2mz1zmb1s) | [Plugin](https://github.com/thewizrd/iTunes-SMTC) | - |
 | [Kugou Music](https://www.kugou.com) | - | ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-11-01_12-51-44.png?raw=true) Timeline issues |
 | [Listen 1](https://listen1.github.io/listen1) | - | - |
-| [LX Music](https://github.com/lyswhut/lx-music-desktop) | - | In LX Music settings "Open API", check "Enable Open API Service";<br>In BetterLyrics settings under the "Playback Source" section, enter the LX Music server address in "LX Music Server". |
+| [LX Music](https://github.com/lyswhut/lx-music-desktop) | - | Check "Enable Open API Service" in LX Music Settings "Open API";<br>Input LX Music server address in BetterLyrics Settings under "Playback Sources" -> "LX Music Server". |
 | [Microsoft Edge](https://www.microsoft.com/edge) | - | - |
 | [MoeKoe Music](https://github.com/MoeKoeMusic/MoeKoeMusic) | - | - |
 | [MusicBee](https://getmusicbee.com) | [Plugin](https://github.com/HenryPDT/mb_MediaControl) | - |
 | [PlanetMusic](https://apps.microsoft.com/detail/9nt5122pwqb8) | - | - |
 | [PotPlayer](https://potplayer.daum.net) | - | - |
-| [QQ Music](https://y.qq.com) | - | Ensure you are using a newer version and enable "Show System Media Transport Controls (SMTC)" in QQ Music settings. |
+| [QQ Music](https://y.qq.com) | - | Ensure you are using a newer version, and enable "Show System Media Transport Controls (SMTC)" in QQ Music settings. |
 | [Salt Player for Windows](https://moriafly.com/program/spw.html) | - | - |
 | [Spotify](https://open.spotify.com) | - | - |
 | [Netease Cloud Music](https://music.163.com) | [BetterNCM](https://microblock.cc/betterncm) <br> [InfLink-rs](https://github.com/apoint123/inflink-rs) | ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-11-01_19-25-56.png?raw=true) |
@@ -127,6 +162,6 @@ Usage: Find your music player and install the `plugin` listed in the table.
 - Open the [Apple Music website](https://music.apple.com/) and the Developer Tools window.
 - Log in to your account.
 - Refresh the page.
-- Return to the Developer Tools window, select `Fetch/XHR`, choose a request, find the `media-user-token` header in the Request Headers, and copy its value.
-- Open BetterLyrics and go to `Playback Source` settings.
-- Enter the copied value into the `Apple Music media-user-token` setting and click the accept icon on the right.
+- Return to the Developer Tools window, select `Fetch/XHR`, choose a request, find the `media-user-token` header in the request headers, and copy its value.
+- Open BetterLyrics and go to `Playback Sources` settings.
+- Input the copied value into the `Apple Music media-user-token` setting, then click the accept icon on the right.
