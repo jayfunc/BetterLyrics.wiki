@@ -1,27 +1,24 @@
-# Frequently Asked Questions (FAQ)
+# ❓ Frequently Asked Questions (FAQ)
 
-## Playback & Connection
+## 🎵 Playback & Connection
 
-### No music is playing right now. What should I do?
+### 🤔 Shows no music is playing
 
 Some players require additional configuration. Please check [here](#supported-music-players-configuration-guide).
 
-## Window & Interaction
+## 🪟 Window & Interaction
 
-### How do I move and resize the window? I can't click on it.
+### 🤔 How do I move and resize the window?
 
 If you cannot select or move the window, please ensure you have completed the following two actions:
-
 - Disable `Click-through` in the `Advanced Settings` of `Lyrics Window Management`.
-
 - Set the `Draggable Area` option to anything **_other than_** `None` in the `General` settings of `Lyrics Window Management`.
 
 > Click-through ensures all mouse activity passes through the fixed window widgets, jumping directly to the underlying game or application - [Microsoft Learn](https://learn.microsoft.com/en-us/gaming/game-bar/guide/click-through)
 
-Alternatively, you can skip the above steps and adjust the window position and size directly in the `General` settings of `Lyrics Window Management`. Please see the video clip below.
-![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/PixPin_2025-10-25_09-08-47.gif?raw=true)
+Alternatively, skip the above steps and adjust the window position and size directly by going to `Settings` -> `Lyrics Window Management` -> `General` -> `Window Bounds`.
 
-### I can't see any buttons / Is the bottom command bar hidden?
+### 🤔 I can't see any buttons / Is the bottom command bar hidden?
 
 **Top and Bottom Command Bars:**
 By default, the top and bottom command bars (playback control panel) automatically hide when the mouse moves out of their areas. Simply hover over these areas to show them again.
@@ -29,50 +26,74 @@ By default, the top and bottom command bars (playback control panel) automatical
 **Cannot summon the bottom panel:**
 When the window is too small to display the panel, you can only show the playback control panel by hovering over the bottom of the lyrics window and clicking the white line, or by right-clicking inside the window directly.
 
-![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-08-22_14-50-16.png?raw=true)
+## 📃 Lyrics Display
 
-## Lyrics Display
+### 🤔 Incorrect lyrics are displayed (Match error)
 
-### Incorrect lyrics are displayed.
+Open the lyrics search window to manually search for the correct lyrics.
 
-![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/image.png?raw=true)
+The lyrics search window can be opened in one of the following ways:
+- Move the mouse to the bottom area of the window until the bottom control bar appears, then click the magnifying glass icon (🔍) on the bottom right to open the lyrics search window.
+- Right-click the software icon in the system tray and select "Open Lyrics Window".
 
-Open the search panel to manually search for the correct lyrics.
-
-### The lyrics keep moving back and forth (Timeline jumping).
-
-![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-08-22_14-59-53.png?raw=true)
+### 🤔 The lyrics keep moving back and forth (Timeline jumping)
 
 Go to `Settings` > `Playback Source` > Disable `Lyrics Timeline Sync` or increase the `Lyrics Timeline Sync Threshold`.
 
-## Mode & Appearance
+### 🤔 How do I setup local lyrics source?
 
-### How do I add more modes?
+**Step 1: Add Folder**
+Go to `Settings` -> `Media Library`, click the `Add` button, add the folder where you store your lyrics (or music files with embedded lyrics), and ensure the switch on the right is **"On"**.
 
-If you are using this app for the first time, only the Standard Mode is added initially. To add more modes, follow these steps:
+**Step 2: Prepare Files**
+The software supports two methods:
 
-`Settings` -> `Lyrics Window Management` -> `+` -> `Your preferred mode`
+1.  **External Lyrics Files (.lrc/.eslrc/.ttml)**
+    When comparing, the software **does not distinguish word order** and **automatically ignores punctuation**.
+    * **Recommended Naming:** `Artist - Title.lrc`
+    * **Also Supported:** `Title Artist.lrc`
+    * **Also Supported:** `Title (Live) - Artist.lrc`
+    * *Example: When playing "Love Story" by Taylor Swift, the file name `love_story_taylor_swift.lrc` can also be accurately identified.*
 
-![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/PixPin_2025-10-24_18-06-32.gif?raw=true)
+2.  **Embedded Lyrics**
+    If your local music files (.mp3/.flac, etc.) already have lyrics written in their tags, the software will automatically read them.
 
-### How do I switch modes?
+> Recommended ways to check music file tag information:
+> - [Music Tag](https://www.cnblogs.com/vinlxc/p/11347744.html): Browse local song meta information
+> - If **Step 1: Add Folder** is completed, you can go to the `Music Library` in BetterLyrics, click the three dots icon (···) on the right side of the music item to show the parsed meta information (which may differ from the actual information).
+
+> To ensure successful matching for **Embedded Lyrics**, the following tools are recommended:
+> - [Music Tag](https://www.cnblogs.com/vinlxc/p/11347744.html): Batch write **all meta information** into local music file tags
+> - [LDDC](https://github.com/chenmozhijin/LDDC): Batch write **verbatim lyrics** into local music file tags
+
+## 🎨 Mode & Appearance
+
+### 🤔 How do I add more modes?
+
+The software has initially added all preset modes for you.
+
+You can import window state files shared by others: Go to `Settings` -> `Lyrics Window Management` -> Import (Down arrow icon) -> Select the file to import (`.json` format).
+
+> To export the window state, right-click on the window state and select `Export`.
+
+### 🤔 How do I switch modes?
 
 You can switch modes by pressing the default shortcut `Ctrl + Alt + S` and selecting a mode displayed on the screen. (Press `Esc` to close the selection window)
 
-![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/PixPin_2025-10-24_18-07-45.gif?raw=true)
+## 📂 Data & Feedback
 
-## Data & Feedback
-
-### Where are lyrics cached?
+### 🤔 Where are lyrics cached?
 
 `%LocalAppData%\Packages\37412.BetterLyrics_rd1g0rsrrtxw8\LocalCache\lyrics`
 
-### How do I report an issue? (Log location)
+### 🤔 How do I report an issue? (Log location)
 
 Please include software logs when reporting issues. The log location is as follows:
 `%LocalAppData%\Packages\37412.BetterLyrics_rd1g0rsrrtxw8\LocalCache\logs`
 
 # Supported Music Players (Configuration Guide)
+
+Usage: Find your music player and install the `plugin` listed in the table.
 
 | Music Player | Plugin | Notes |
 | :--- | :--- | :--- |
