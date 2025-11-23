@@ -148,12 +148,13 @@ Usage: Find your music player and install the `Plugin` listed in the table.
 | [Microsoft Edge](https://www.microsoft.com/edge) | - | - |
 | [MoeKoe Music](https://github.com/MoeKoeMusic/MoeKoeMusic) | - | - |
 | [MusicBee](https://getmusicbee.com) | [Plugin](https://github.com/HenryPDT/mb_MediaControl) | - |
+| [MusicPlayer2](https://github.com/zhongyang219/MusicPlayer2) | - | - |
+| [Netease Cloud Music](https://music.163.com) | [BetterNCM](https://microblock.cc/betterncm) <br> [InfLink-rs](https://github.com/apoint123/inflink-rs) | ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-11-01_19-25-56.png?raw=true) |
 | [PlanetMusic](https://apps.microsoft.com/detail/9nt5122pwqb8) | - | - |
 | [PotPlayer](https://potplayer.daum.net) | - | - |
 | [QQ Music](https://y.qq.com) | - | Ensure you are using a newer version, and enable "Show System Media Transport Controls (SMTC)" in QQ Music settings. |
 | [Salt Player for Windows](https://moriafly.com/program/spw.html) | - | - |
 | [Spotify](https://open.spotify.com) | - | - |
-| [Netease Cloud Music](https://music.163.com) | [BetterNCM](https://microblock.cc/betterncm) <br> [InfLink-rs](https://github.com/apoint123/inflink-rs) | ![](https://github.com/jayfunc/BetterLyrics/blob/dev/FAQ/Snipaste_2025-11-01_19-25-56.png?raw=true) |
 | [Windows Media Player](https://apps.microsoft.com/detail/9wzdncrfj3pt) | - | - |
 | - | - | - |
 
