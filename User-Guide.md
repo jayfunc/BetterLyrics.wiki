@@ -132,6 +132,10 @@ Please attach software logs when reporting issues. The log location is as follow
 
 Usage: Find your music player and install the `Plugin` listed in the table.
 
+> <mark>Supported music players include, but are not limited to, the list below. Please refer to your actual experience for confirmation.</mark>
+
+> <mark>All media players that have integrated with [SMTC](https://learn.microsoft.com/en-us/windows/uwp/audio-video-camera/integrate-with-systemmediatransportcontrols) are supported.</mark>
+
 | Music Player | Plugin | Notes |
 | :--- | :--- | :--- |
 | [AIMP](https://www.aimp.ru) | [Plugin](https://www.aimp.ru/?do=catalog&rec_id=1097) | - |
