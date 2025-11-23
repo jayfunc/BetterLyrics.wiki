@@ -1,3 +1,5 @@
+> **[中文版本](https://github.com/jayfunc/BetterLyrics/wiki/使用指南)**
+
 # ❓ Frequently Asked Questions (FAQ)
 
 ## 🎵 Playback & Connection
