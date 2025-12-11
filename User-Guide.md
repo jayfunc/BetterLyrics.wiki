@@ -23,13 +23,7 @@ Some players require extra configuration. Please check [here](#known-supported-m
 
 ### 🤔 How to move and resize the window?
 
-If you cannot select or move the window, please ensure you have completed the following two operations:
-- Disable `Click-through` in `Advanced Settings` under `Lyrics Window Management`.
-- Set the `Draggable Area` option to anything **_other than_** `None` in the `General` settings under `Lyrics Window Management`.
-
-> Click-through ensures all mouse activity passes through the fixed widget, going directly to the underlying game or application - [Microsoft Learn](https://learn.microsoft.com/en-us/gaming/game-bar/guide/click-through)
-
-Alternatively, skip the steps above and go directly to `Settings` -> `Lyrics Window Management` -> `General` -> `Window Borders` to adjust the window position and size.
+If you cannot select or move the window, please check if you have set the `Draggable Area` option to `None` by mistake in the `Window` settings under `Lyrics Window Management`.
 
 ### 🤔 I can't see any buttons / The bottom command bar is hidden
 
@@ -39,15 +33,9 @@ By default, when the mouse moves out of the top command bar and bottom command b
 **Cannot summon bottom panel:**
 When the window is too small to display the panel, you can only show the playback control panel by hovering over the bottom of the lyrics window and clicking the white line, or by directly right-clicking inside the window.
 
-### 🤔 How to go full screen?
-
-In this software, full screen is treated as a separate status mode. Please refer to [How to switch modes?](#-how-to-switch-modes)
-
 ### 🤔 What are the default shortcuts?
 
 - `Ctrl + Alt + H`: Show/Hide lyrics window
-- `Ctrl + Alt + B`: Show/Hide lyrics window border
-- `Ctrl + Alt + C`: Enable/Disable lyrics window mouse click-through ([What is click-through?](https://learn.microsoft.com/en-us/gaming/game-bar/guide/click-through))
 - `Ctrl + Alt + S`: Switch lyrics window status (mode)
 - `Ctrl + Alt + P`: Play/Pause current track
 - `Ctrl + Alt + Right`: Next track
